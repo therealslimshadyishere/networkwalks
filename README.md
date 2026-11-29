@@ -127,7 +127,9 @@ Week-4/
 │   ├── pdf3.png
 │   ├── rep1.png
 │   ├── rep2.png
-│   └── rep3.png
+│   ├── rep3.png
+│   ├── mediroza_db_backup_2019.sql
+│   └── transcript.docx
 │
 └── Report/
     └── Mediroza_Penetration_Test_Report.docx
@@ -149,13 +151,3 @@ This project provided practical exposure to:
 - Technical reporting and remediation planning.
 
 It also reinforced the importance of adapting when a tool or workflow fails and selecting an alternative approach to achieve the assessment objective.
-
-## Disclaimer
-
-This project was conducted as an authorised academic capstone security assessment under instructor direction.
-
-All testing was performed within the assigned scope. This repository is intended for educational and professional portfolio purposes only.
-
-No real patient information, credentials, session tokens, recovered passwords or sensitive database contents should be published.
-
-**The techniques demonstrated here must only be used against systems for which explicit authorisation has been obtained.**
