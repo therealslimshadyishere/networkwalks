@@ -113,7 +113,7 @@ The combination of authentication weaknesses, exposed database backups and inade
 ## Repository Structure
 
 ```text
-Mediroza-Penetration-Testing/
+Week-4/
 │
 ├── README.md
 │
