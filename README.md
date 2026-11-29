@@ -129,7 +129,7 @@ Week-4/
 │   ├── rep2.png
 │   └── rep3.png
 │
-└── Reports/
+└── Report/
     └── Mediroza_Penetration_Test_Report.docx
 ```
 
