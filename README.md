@@ -1,4 +1,4 @@
-# Mediroza General Hospital — Web Application Penetration Testing
+# Mediroza General Hospital — Penetration Testing Project
 
 ![Security Assessment](https://img.shields.io/badge/Project-Cybersecurity-blue)
 ![Assessment](https://img.shields.io/badge/Type-Web%20Application%20Pentest-orange)
